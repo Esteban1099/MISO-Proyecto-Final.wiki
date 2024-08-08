@@ -9,9 +9,7 @@
 | Alejandro Martinez|ma.martinezp123@uniandes.edu.co      | Desarrollador |
 
 ### Contexto
-Actualmente se cuenta con una aplicación llamada recetario, en donde un administrador gestiona los ingredientes y recetas de un restaurante. La versión actual de la aplicación ya ofrece una gama de funcionalidades que abordan necesidades básicas, como el registro y edición de recetas, el manejo de listas de ingredientes, y una calculadora para adaptar recetas a un número específico de personas. 
-
-Se requiere mejorar la aplicación de recetario de tal manera que ahora se maneje un administrador por una cadena de restaurantes permitiendo la gestión de los mismos; cada restaurante va a tener chefs asociados, para que, junto con el administrador, gestionen los menús semanales, recetas e ingredientes de un restaurante de la cadena; también debe incorporar capacidades avanzadas, como la planificación de compras basada en los menús semanales y la analítica de datos para optimizar la adquisición de ingredientes. 
+ABCall es una empresa especializada en la tercerización de servicios de atención al cliente, enfocada en servir a pequeñas y medianas empresas que carecen de la infraestructura para operar un centro de servicio propio. Con el objetivo de posicionarse como un líder en este segmento, ABCall ofrece un innovador servicio de manejo de llamadas de entrada y salida. Este servicio se complementa con la automatización de procesos, integración ágil con sistemas de información existentes, y la inclusión de tecnologías avanzadas como aprendizaje de máquina, inteligencia artificial generativa, y soluciones basadas en web 3.0 (blockchain). El producto a desarrollar deberá incorporar estas capacidades para ofrecer una solución integral y avanzada en la gestión de atención al cliente.
 
 ### Requerimientos
 
