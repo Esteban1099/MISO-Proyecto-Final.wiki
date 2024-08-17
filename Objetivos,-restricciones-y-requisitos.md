@@ -1,1 +1,0 @@
-## Objetivos, Restricciones y Requisitos
