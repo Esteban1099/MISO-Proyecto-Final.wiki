@@ -2,7 +2,7 @@
 
 [EDT](EDT)
 
-## Documento 1
+## Documento entregable
 
 En el documento a continuación se encontrarán los siguientes puntos:
 1. Se definen al menos 2 objetivos
