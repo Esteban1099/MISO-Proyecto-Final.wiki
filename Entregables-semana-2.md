@@ -14,6 +14,7 @@ En el documento a continuación se encontrarán los siguientes puntos:
 7. Se describe el esfuerzo estimado para construir la aplicación
 8. Se definen al menos 2 requisitos de calidad
 9. Backlog
+[Proyecto Final 1 - Entrega Semana 2.pdf](https://github.com/user-attachments/files/16646926/Proyecto.Final.1.-.Entrega.Semana.2.pdf)
 
 ## Documento de estrategía de pruebas
 
