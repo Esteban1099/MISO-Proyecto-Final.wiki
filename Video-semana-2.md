@@ -1,0 +1,1 @@
+[Video Semana 2](https://drive.google.com/file/d/1FW9jkgb_Ww0n2u-U6apbuvDuxQGrW6F_/view?usp=sharing)
