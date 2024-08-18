@@ -8,12 +8,12 @@ En el documento a continuación se encontrarán los siguientes puntos:
 1. Se definen al menos 2 objetivos
 2. Se definen al menos 2 restricciones de negocio
 3. Se definen al menos 2 restricciones de tecnología
-4. Se definen al menos 2 requisitos de calidad
-5. Se define el problema de negocio a resolver
-6. Se definen los objetivos de los stakeholders 
-7. Se identifican los riesgos
-8. Se describen las restricciones de negocio y tecnología 
-9. Se describe el esfuerzo estimado para construir la aplicación
+4. Se define el problema de negocio a resolver
+5. Se definen los objetivos de los stakeholders 
+6. Se identifican los riesgos
+7. Se describe el esfuerzo estimado para construir la aplicación
+8. Se definen al menos 2 requisitos de calidad
+9. Backlog
 
 ## Documento de estrategía de pruebas
 
