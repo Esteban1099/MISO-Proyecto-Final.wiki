@@ -32,5 +32,6 @@ En el documento a continuación se encontrarán los siguientes puntos:
 ![image](https://github.com/user-attachments/assets/219d265d-b78c-4296-ace7-d0d05e9a3463)
 
 ## Backlog historias de usuario de arquitectura
+https://github.com/users/Esteban1099/projects/4
 
 ## Tablero de tareas
