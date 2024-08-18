@@ -17,6 +17,8 @@ En el documento a continuación se encontrarán los siguientes puntos:
 
 ## Documento de estrategía de pruebas
 
+[Estrategia de Pruebas - v1.0.0-1.pdf](https://github.com/user-attachments/files/16646918/Estrategia.de.Pruebas.-.v1.0.0-1.pdf)
+
 ## Visión de arquitectura (diagramas)
 
 ### Diagrama de contexto
