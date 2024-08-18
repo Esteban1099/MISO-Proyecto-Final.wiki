@@ -16,6 +16,8 @@ En el documento a continuación se encontrarán los siguientes puntos:
 9. Se describe el esfuerzo estimado para construir la aplicación
 
 ## Documento de estrategía de pruebas
+[Estrategia de Pruebas - v1.0.0-1.pdf](https://github.com/user-attachments/files/16646904/Estrategia.de.Pruebas.-.v1.0.0-1.pdf)
+
 
 ## Visión de arquitectura (diagramas)
 
