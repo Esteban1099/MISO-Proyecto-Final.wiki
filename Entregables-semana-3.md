@@ -24,5 +24,10 @@ A continuación se encuentra el cálculo de la velocidad del equipo por semana
 
 [Estrategia de Pruebas - v2.0.0.pdf](https://github.com/user-attachments/files/16737410/Estrategia.de.Pruebas.-.v2.0.0.pdf)
 
+## Documento de frameworks y ambientes
+
+[Frameworks Y ambientes v1.0.0.pdf](https://github.com/user-attachments/files/16737431/Frameworks.Y.ambientes.v1.0.0.pdf)
+
+
 
 
