@@ -7,3 +7,10 @@ El documento a continuación contiene los siguientes puntos:
 4. Se detallan las historias de arquitectura
 
 [Historias de usuario funcionales Proyecto de Grado.pdf](https://github.com/user-attachments/files/16737360/Historias.de.usuario.funcionales.Proyecto.de.Grado.pdf)
+
+## Priorización de las historias de usuario
+
+A continuación se colocará el link a nuestro proyecto en Jira, en la sección del backlog están todas las historias de usuario, sin embargo, las historias de usuario que se encuentran con la etiqueta "MVP" son las priorizadas para el segundo ciclo del proyecto de grado
+
+[Product Backlog](https://miso-proyecto-final.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
+
