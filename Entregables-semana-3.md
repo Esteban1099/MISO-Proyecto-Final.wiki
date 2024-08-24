@@ -20,4 +20,9 @@ A continuación se encuentra el cálculo de la velocidad del equipo por semana
 
 [Calculo de velocidad.xlsx](https://github.com/user-attachments/files/16737364/Calculo.de.velocidad.xlsx)
 
+## Documento de estrategia de pruebas
+
+[Estrategia de Pruebas - v2.0.0.pdf](https://github.com/user-attachments/files/16737410/Estrategia.de.Pruebas.-.v2.0.0.pdf)
+
+
 
