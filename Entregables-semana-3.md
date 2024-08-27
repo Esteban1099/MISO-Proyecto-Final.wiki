@@ -10,7 +10,9 @@ El documento a continuación contiene los siguientes puntos:
 
 ## Priorización de las historias de usuario
 
-A continuación se colocará el link a nuestro proyecto en Jira, en la sección del backlog están todas las historias de usuario, sin embargo, las historias de usuario que se encuentran con la etiqueta "MVP" son las priorizadas para el segundo ciclo del proyecto de grado
+A continuación se colocará el link a nuestro proyecto en Jira, en la sección del backlog están todas las historias de usuario, sin embargo, las historias de usuario que se encuentran con la etiqueta "MVP" son las priorizadas para el segundo ciclo del proyecto de grado.
+
+Al día de esta entrega, contamos con 78 puntos de Historia de Usuario.
 
 [Product Backlog](https://miso-proyecto-final.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
 
