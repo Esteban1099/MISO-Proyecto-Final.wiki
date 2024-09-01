@@ -9,6 +9,8 @@ Hoja de trabajo con avance de los modelos de arquitectura, patrones detallados y
 
 [Experimento Disponibilidad](https://github.com/user-attachments/files/16829734/enunciado.diseno.dle.experimento.1.pptx)
 
+[Experimento seguridad.pptx](https://github.com/user-attachments/files/16829770/Experimento.seguridad.pptx)
+
 ## Documento de estrategia de pruebas
 
 ## Tableros
