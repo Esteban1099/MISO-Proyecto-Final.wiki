@@ -1,10 +1,9 @@
-## Vista funcional
+## Documento de arquitectura
 
-## Vista de despliegue
-
-## Vista de información
-
-## Patrones de diseño y explicación de ASRs
+El documento que se observa a continuación abarca la siguiente entrega:
+Hoja de trabajo con avance de los modelos de arquitectura, patrones detallados y experimento
+1. Se incluyen los modelos de arquitectura (vista funcional, de despliegue y de información con sus respectivos modelos)
+2. Se incluyen el diseño detallado de arquitectura con los patrones de diseño detallado. Se explica el razonamiento para la selección de dichos patrones y su relación con los ASRs del proyecto. 
 
 ## Documento del experimento de arquitectura
 
