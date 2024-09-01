@@ -33,7 +33,7 @@ En el documento a continuación se encontrarán los siguientes puntos:
 ![image](https://github.com/user-attachments/assets/287e1385-1459-499e-b31b-7aa6d0ea93dd)
 
 ### Modelo de datos
-![image](https://github.com/user-attachments/assets/f3eb08f6-2340-4eec-b4a2-0e64e8842c27)
+![image](https://github.com/user-attachments/assets/50eec9d6-65aa-44d3-9f12-5bc0b7428bb2)
 
 ## Backlog historias de usuario de arquitectura
 https://github.com/users/Esteban1099/projects/4
