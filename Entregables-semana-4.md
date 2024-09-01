@@ -7,6 +7,8 @@ Hoja de trabajo con avance de los modelos de arquitectura, patrones detallados y
 
 ## Documento del experimento de arquitectura
 
+[Experimento Disponibilidad](https://github.com/user-attachments/files/16829734/enunciado.diseno.dle.experimento.1.pptx)
+
 ## Documento de estrategia de pruebas
 
 ## Tableros
