@@ -13,6 +13,8 @@ Hoja de trabajo con avance de los modelos de arquitectura, patrones detallados y
 
 ## Documento de estrategia de pruebas
 
+[Estrategia de Pruebas - v3.0.0.pdf](https://github.com/user-attachments/files/16829793/Estrategia.de.Pruebas.-.v3.0.0.pdf)
+
 ## Tableros
 
 [Tablero historias funcionales - Jira](https://miso-proyecto-final.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
