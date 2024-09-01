@@ -27,7 +27,7 @@ En el documento a continuación se encontrarán los siguientes puntos:
 ![image](https://github.com/user-attachments/assets/35036cf5-ba76-47b4-b9d4-a258b4b4c4b6)
 
 ### Diagrama de componentes
-![image](https://github.com/user-attachments/assets/06409c86-7ab9-46f0-b427-069b5def1d74)
+![image](https://github.com/user-attachments/assets/f1780ee3-a430-49d0-8594-9b013ae31e94)
 
 ### Diagrama de despliegue
 ![image](https://github.com/user-attachments/assets/287e1385-1459-499e-b31b-7aa6d0ea93dd)
