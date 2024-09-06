@@ -1,6 +1,6 @@
 ## Documento de arquitectura
 
-[Diseno Arquitectura.pptx](https://github.com/user-attachments/files/16829797/Diseno.Arquitectura.pptx)
+[Diseno.Arquitectura.pptx](https://github.com/user-attachments/files/16902165/Diseno.Arquitectura.pptx)
 
 El documento que se observa a continuación abarca la siguiente entrega:
 Hoja de trabajo con avance de los modelos de arquitectura, patrones detallados y experimento
