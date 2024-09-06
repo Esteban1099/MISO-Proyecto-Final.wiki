@@ -6,7 +6,7 @@ El documento a continuación contiene los siguientes puntos:
 3. Se incluyen las historias de usuario web y móvil para el proyecto
 4. Se detallan las historias de arquitectura
 
-[Historias de usuario funcionales Proyecto de Grado.pdf](https://github.com/user-attachments/files/16829844/Historias.de.usuario.funcionales.Proyecto.de.Grado.pdf)
+[Historias de usuario funcionales Proyecto de Grado.pdf](https://github.com/user-attachments/files/16901995/Historias.de.usuario.funcionales.Proyecto.de.Grado.pdf)
 
 ## Priorización de las historias de usuario
 
