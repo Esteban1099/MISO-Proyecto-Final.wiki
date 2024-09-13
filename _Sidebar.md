@@ -7,6 +7,7 @@
 * [Entregables Semana 2](Entregables-semana-2)
 * [Entregables Semana 3](Entregables-semana-3)
 * [Entregables Semana 4 y 5 (actualización)](Entregables-semana-4-y-5-(actualización))
+* [Entregables Semana 6](Entregables-semana-6)
 ----------
 
 
