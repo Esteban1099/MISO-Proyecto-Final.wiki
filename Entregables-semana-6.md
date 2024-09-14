@@ -34,3 +34,13 @@ Los prototipos propuestos están abiertos a mejoras y modificaciones de acuerdo 
 
 [Móvil](https://drive.google.com/file/d/1rKpfzSo814sDjzKdPqdGeFn5QuEfvgmL/view?usp=sharing)
 
+## Prototipo Web Figma
+
+Los prototipos propuestos están abiertos a mejoras y modificaciones de acuerdo a la retroalimentación recibida.
+
+### Prototipo
+[Prototipo web](https://www.figma.com/proto/1mgpFcGOqgAVXL3VvApkwX/Proyecto-de-grado-Mobile?node-id=5-3&node-type=canvas&t=BXrDk2qVpzqwMtGv-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=5%3A3&share=1)
+
+### Video de muestra y explicación
+
+[Web](https://drive.google.com/file/d/1rKpfzSo814sDjzKdPqdGeFn5QuEfvgmL/view?usp=sharing)
