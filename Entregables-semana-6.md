@@ -7,6 +7,9 @@
 https://github.com/user-attachments/assets/be48a166-f637-40cd-8b14-299a9eb39890
 
 ### Análisis y conclusiones
+[Resultados Experimento Seguridad](https://github.com/user-attachments/files/17003085/Resultados.Experimento.Seguridad.pptx)
+
+
 
 ## Experimento de arquitectura - Disponibilidad
 
