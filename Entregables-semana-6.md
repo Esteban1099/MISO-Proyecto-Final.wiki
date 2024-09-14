@@ -12,6 +12,10 @@ https://github.com/user-attachments/assets/be48a166-f637-40cd-8b14-299a9eb39890
 
 [Experimento Disponibilidad](https://github.com/user-attachments/files/17002540/Experimento.Disponibilidad.pptx)
 
+### Video ejecución y resultados
+
+
+
 ### Análisis y conclusiones
 
 [Resultados Experimento Disponibilidad](https://github.com/user-attachments/files/17002548/Resultados.Experimento.Disponibilidad.pptx)
