@@ -25,6 +25,8 @@ https://github.com/user-attachments/assets/be48a166-f637-40cd-8b14-299a9eb39890
 
 ## Prototipo móvil Figma
 
+Los prototipos propuestos están abiertos a mejoras y modificaciones de acuerdo a la retroalimentación recibida.
+
 ### Prototipo
 [Prototipo móvil](https://www.figma.com/proto/1mgpFcGOqgAVXL3VvApkwX/Proyecto-de-grado-Mobile?node-id=5-3&node-type=canvas&t=BXrDk2qVpzqwMtGv-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=5%3A3&share=1)
 
