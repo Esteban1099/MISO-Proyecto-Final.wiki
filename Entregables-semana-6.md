@@ -39,7 +39,7 @@ Los prototipos propuestos están abiertos a mejoras y modificaciones de acuerdo 
 Los prototipos propuestos están abiertos a mejoras y modificaciones de acuerdo a la retroalimentación recibida.
 
 ### Prototipo
-[Prototipo web](https://www.figma.com/proto/1mgpFcGOqgAVXL3VvApkwX/Proyecto-de-grado-Mobile?node-id=5-3&node-type=canvas&t=BXrDk2qVpzqwMtGv-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=5%3A3&share=1)
+[Prototipo web](https://www.figma.com/design/5Y6VlPp5EgGE5p1qQo1vm6/ABCall-Web?node-id=0-1&node-type=canvas)
 
 ### Video de muestra y explicación
 
