@@ -43,4 +43,6 @@ Los prototipos propuestos están abiertos a mejoras y modificaciones de acuerdo 
 
 ### Video de muestra y explicación
 
-[Web](https://drive.google.com/file/d/1rKpfzSo814sDjzKdPqdGeFn5QuEfvgmL/view?usp=sharing)
+[Web](https://github.com/user-attachments/assets/783406d6-b66e-409b-b164-3c61b2c5bd87)
+
+
