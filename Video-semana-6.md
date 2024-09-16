@@ -1,0 +1,1 @@
+[Video semana 6](https://uniandes.voicethread.com/myvoice/thread/29014198/163570215)
