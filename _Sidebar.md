@@ -8,6 +8,7 @@
 * [Entregables Semana 3](Entregables-semana-3)
 * [Entregables Semana 4 y 5 (actualización)](Entregables-semana-4-y-5-(actualización))
 * [Entregables Semana 6](Entregables-semana-6)
+* [Entregables Semana 7](Entregables-semana-7)
 ----------
 
 
@@ -18,4 +19,5 @@
 * [Video semana 4](Video-semana-4)
 * [Video semana 5](Video-semana-5)
 * [Video semana 6](Video-semana-6)
+* [Video semana 7](Video-semana-7)
 
