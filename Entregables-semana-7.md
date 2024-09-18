@@ -16,3 +16,9 @@ De acuerdo a las pruebas realizadas y recomendaciones se crearon los siguientes 
 * [Mejoras web rol empresa](https://github.com/Esteban1099/MISO-Proyecto-Final/issues/63)
 
 Así mismo dentro de cada issue se encontrará un comentario con la evidencia del ajuste realizado
+
+### Diagrama de información
+
+Concluimos que se puede dar el caso donde un consumidor pertenezca a varios clientes, por lo tanto ajustamos el diagrama de información
+![PF1 - Modelo de dominio (1)](https://github.com/user-attachments/assets/e64a465f-ad4f-4c6e-b6ca-80a7a7254cc9)
+[Diseno.Arquitectura (1).pptx](https://github.com/user-attachments/files/17037814/Diseno.Arquitectura.1.pptx)
