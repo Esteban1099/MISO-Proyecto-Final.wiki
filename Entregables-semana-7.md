@@ -33,4 +33,5 @@ Concluimos que se puede dar el caso donde un consumidor pertenezca a varios clie
 Se agregó una historia de usuario adicional que consideramos parte del MVP
 [Historias de usuario funcionales Proyecto de Grado.pdf](https://github.com/user-attachments/files/17052267/Historias.de.usuario.funcionales.Proyecto.de.Grado.pdf)
 
-Y en 
+Y en Jira se puede observar el detalle de las historias de usuario en la descripción de cada una; adicionalmente se realizó la calificación del detalle en los comentarios de cada tarea 
+[Product Backlog](https://miso-proyecto-final.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
