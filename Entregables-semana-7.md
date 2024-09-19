@@ -19,6 +19,9 @@ Así mismo dentro de cada issue se encontrará un comentario con la evidencia de
 
 [Inventario pruebas exploratorias móvil.xlsx](https://github.com/user-attachments/files/17051390/Inventario.pruebas.exploratorias.movil.xlsx)
 
+[Inventario pruebas exploratorias web.xlsx](https://github.com/user-attachments/files/17051941/Inventario.pruebas.exploratorias.web.xlsx)
+
+
 ### Diagrama de información
 
 Concluimos que se puede dar el caso donde un consumidor pertenezca a varios clientes, por lo tanto ajustamos el diagrama de información
