@@ -37,3 +37,7 @@ Se agregó una historia de usuario adicional que consideramos parte del MVP
 Y en Jira se puede observar el detalle de las historias de usuario en la descripción de cada una; adicionalmente se realizó la calificación del detalle en los comentarios de cada tarea 
 
 [Product Backlog](https://miso-proyecto-final.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
+
+### Prototipo Web con diseño
+
+[Prototipo Web](https://www.figma.com/proto/5Y6VlPp5EgGE5p1qQo1vm6/ABCall-Web?page-id=1%3A2&node-id=138-3936&node-type=frame&viewport=-1234%2C161%2C0.29&t=8raDzFwn0ua7TQIP-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=138%3A3936)
