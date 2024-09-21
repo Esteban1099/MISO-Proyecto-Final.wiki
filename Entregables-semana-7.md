@@ -44,4 +44,4 @@ Y en Jira se puede observar el detalle de las historias de usuario en la descrip
 
 
 ### Prototipo Movil
-[Prototipo Movil](https://www.figma.com/design/1mgpFcGOqgAVXL3VvApkwX/Proyecto-de-grado-Mobile?node-id=2109-21&node-type=canvas&t=XcZ0CnI627myQMgw-0)
+[Prototipo Movil](https://www.figma.com/proto/1mgpFcGOqgAVXL3VvApkwX/Proyecto-de-grado-Mobile?node-id=2125-1012&node-type=canvas&t=6XKo2eRg24q0d7IA-0&scaling=min-zoom&content-scaling=fixed&page-id=2109%3A21)
