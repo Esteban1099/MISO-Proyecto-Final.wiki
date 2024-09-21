@@ -32,16 +32,25 @@ Concluimos que se puede dar el caso donde un consumidor pertenezca a varios clie
 
 Se agregó una historia de usuario adicional que consideramos parte del MVP
 
-[Historias de usuario funcionales Proyecto de Grado.pdf](https://github.com/user-attachments/files/17052267/Historias.de.usuario.funcionales.Proyecto.de.Grado.pdf)
+[Historias de usuario funcionales Proyecto de Grado.pdf](https://github.com/user-attachments/files/17082406/Historias.de.usuario.funcionales.Proyecto.de.Grado.pdf)
 
-Y en Jira se puede observar el detalle de las historias de usuario en la descripción de cada una; adicionalmente se realizó la calificación del detalle en los comentarios de cada tarea 
+Y en Jira se puede observar el detalle de las historias de usuario en la descripción de cada una; adicionalmente se realizó la calificación del detalle en los comentarios de cada tarea y se observará la división de tareas para el sprint 1, 2 y 3 del proyecto de grado 2 
 
 [Product Backlog](https://miso-proyecto-final.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
 
-### Prototipo Web con diseño
+### Prototipo Web
+
+El prototipo a continuación viene con diseño y estilos de página
 
 [Prototipo Web](https://www.figma.com/proto/5Y6VlPp5EgGE5p1qQo1vm6/ABCall-Web?page-id=1%3A2&node-id=138-3936&node-type=frame&viewport=-1234%2C161%2C0.29&t=8raDzFwn0ua7TQIP-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=138%3A3936)
 
 
-### Prototipo Movil
+### Prototipo Móvil
+
+El prototipo a continuación viene con diseño y estilos de mobile
+
 [Prototipo Movil](https://www.figma.com/proto/1mgpFcGOqgAVXL3VvApkwX/Proyecto-de-grado-Mobile?node-id=2125-1012&node-type=canvas&t=6XKo2eRg24q0d7IA-0&scaling=min-zoom&content-scaling=fixed&page-id=2109%3A21)
+
+### Evidencia Planeación sprint 1, 2 y 3
+
+[Video planeación sprints](https://drive.google.com/file/d/1g8BUgj9M5K3MNCjEPJWpYHz8Vyw2B2Ub/view?usp=sharing)
