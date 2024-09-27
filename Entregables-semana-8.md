@@ -39,3 +39,7 @@ El prototipo a continuación viene con diseño y estilos de mobile
 #### Documentación técnica de los prototipos
 
 [Documentación técnica prototipo.pdf](https://github.com/user-attachments/files/17157421/Documentacion.tecnica.prototipo.pdf)
+
+#### Lecciones aprendidas
+
+[Lecciones aprendidas.pdf](https://github.com/user-attachments/files/17157452/Lecciones.aprendidas.pdf)
