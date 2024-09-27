@@ -31,3 +31,7 @@ El prototipo a continuación viene con diseño y estilos de página
 El prototipo a continuación viene con diseño y estilos de mobile
 
 [Prototipo Movil](https://www.figma.com/proto/1mgpFcGOqgAVXL3VvApkwX/Proyecto-de-grado-Mobile?node-id=2125-1012&node-type=canvas&t=6XKo2eRg24q0d7IA-0&scaling=min-zoom&content-scaling=fixed&page-id=2109%3A21)
+
+![Navegacion app mobile proyecto final](https://github.com/user-attachments/assets/a81711a5-5b11-4934-b93c-3be264632f44)
+
+[GUI](https://miro.com/app/board/uXjVLa8MIcI=/?share_link_id=184761832479)
