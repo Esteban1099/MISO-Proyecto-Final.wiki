@@ -35,3 +35,7 @@ El prototipo a continuación viene con diseño y estilos de mobile
 ![Navegacion app mobile proyecto final](https://github.com/user-attachments/assets/a81711a5-5b11-4934-b93c-3be264632f44)
 
 [GUI](https://miro.com/app/board/uXjVLa8MIcI=/?share_link_id=184761832479)
+
+#### Documentación técnica de los prototipos
+
+[Documentación técnica prototipo.pdf](https://github.com/user-attachments/files/17157421/Documentacion.tecnica.prototipo.pdf)
