@@ -11,3 +11,5 @@ Se anexa el documento de historias de usuario funcionales detalladas
 [Historias de usuario funcionales Proyecto de Grado.pdf](https://github.com/user-attachments/files/17157267/Historias.de.usuario.funcionales.Proyecto.de.Grado.pdf)
 
 En Jira también se encuentran detalladas por lo tanto se anexa la url de la misma
+
+[Product Backlog](https://miso-proyecto-final.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
