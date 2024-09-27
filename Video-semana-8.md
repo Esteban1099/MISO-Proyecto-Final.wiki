@@ -1,0 +1,1 @@
+[Video semana 8](https://uniandes.voicethread.com/myvoice/thread/29136009/163916277)
