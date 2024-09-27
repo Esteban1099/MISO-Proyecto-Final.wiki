@@ -22,6 +22,10 @@ El prototipo a continuación viene con diseño y estilos de página
 
 [Prototipo Web](https://www.figma.com/proto/5Y6VlPp5EgGE5p1qQo1vm6/ABCall-Web?page-id=1%3A2&node-id=138-3936&node-type=frame&viewport=-1234%2C161%2C0.29&t=8raDzFwn0ua7TQIP-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=138%3A3936)
 
+![Mapa de navegacion](https://github.com/user-attachments/assets/ee0bbaa9-e7c8-43e7-948a-ef945691e497)
+
+[GUI](https://miro.com/app/board/uXjVLbc0u0k=/?share_link_id=14054241196)
+
 #### Prototipo Móvil
 
 El prototipo a continuación viene con diseño y estilos de mobile
